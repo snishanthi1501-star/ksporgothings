@@ -25,8 +25,7 @@ const products: Product[] = [
     description:
       "Hand-picked village maruthani leaves naturally shade-dried and finely milled for rich natural color, scalp cooling, and silky hair.",
     weight: "100g / 250g",
-    image:
-      "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80",
+    image: "/images/henna.jpg",
   },
   {
     id: 2,
@@ -37,8 +36,7 @@ const products: Product[] = [
     description:
       "Sun-cured golden Avaram flowers that brighten skin tone naturally, reduce blemishes, and keep the body cool and refreshed.",
     weight: "100g / 250g",
-    image:
-      "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=800&q=80",
+    image: "/images/avarampoo.jpg",
   },
   {
     id: 3,
@@ -49,8 +47,7 @@ const products: Product[] = [
     description:
       "Pure red hibiscus flowers and leaves dried under shade to nourish hair roots, prevent hair fall, and add natural shine.",
     weight: "100g / 250g",
-    image:
-      "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=80",
+    image: "/images/hibiscus.jpg",
   },
   {
     id: 4,
@@ -61,8 +58,7 @@ const products: Product[] = [
     description:
       "Traditional Tamil herbal leaf powder valued for soothing cough, cold, and supporting healthy breathing naturally.",
     weight: "100g / 250g",
-    image:
-      "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80",
+    image: "/images/adathoda.jpg",
   },
   {
     id: 5,
@@ -73,8 +69,7 @@ const products: Product[] = [
     description:
       "Naturally shade-dried whole Keezhanelli plant powder traditionally used for liver wellness, digestion, and internal body balance.",
     weight: "100g / 250g",
-    image:
-      "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80",
+    image: "/images/keezhanelli.jpg",
   },
 ];
 
