@@ -83,8 +83,8 @@ export default function Home() {
 
   const getWhatsAppLink = (productName?: string) => {
     const message = productName
-      ? `Vanakkam KSP Orgothings! I would like to know the price and order *${productName}*.`
-      : `Vanakkam KSP Orgothings! I would like to enquire about your organic herbal products.`;
+      ? `🌿 *Hello KSP Orgothings!*\n\nI would like to place an order:\n✨ *Product:* ${productName}\n📦 *Pack Size / Qty:* (100g / 250g)\n📍 *Delivery City / Pincode:* \n\nPlease share the price & payment details!`
+      : `🌿 *Hello KSP Orgothings!*\n\nI visited your website and would like to know the price list & details for your pure village herbal powders.`;
     return `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(
       message
     )}`;
